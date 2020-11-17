@@ -1,12 +1,8 @@
 {
-        "appStore":"",
 	"xxHost": "https://android.xiaoxiaoapps.com/",
 	"webSite":"https://linke.lanzoui.com/wxx-aotutv",
 	"xxVer":"2.3.2",
-	"faKaUrl":"http://huananka.com/links/2268B932",
-	"kfQQ":"2074628492",
 	"isForceOld":false,
-	"publicInfo":"",
 	"sourceApiOption":"[
 	{\"name\":\"OK网\",\"url\":\"http://cj.okzy.tv/inc/apickm3u8s.php\",\"isDap\":true},
 	{\"name\":\"百度云\",\"url\":\"https://m3u8.dbyunzy.com/api.php/provide/vod/from/dbm3u8/at/xml\",\"isDap\":false},
